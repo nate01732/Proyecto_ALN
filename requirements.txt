@@ -1,0 +1,14 @@
+# --- RAG: indexación y recuperación (pasos 1 a 5) ---
+pymupdf>=1.24            # Paso 1: leer el PDF (el mismo PyMuPDF que usaba Extracción.py)
+sentence-transformers>=3.0  # Paso 3: modelo de embeddings (instala torch y transformers)
+numpy>=1.26              # Paso 4: índice vectorial y similitud coseno
+
+# --- RAG: generación (paso 6) ---
+# Ya vienen como dependencias de sentence-transformers; se listan porque se usan directamente.
+transformers>=4.56       # LLM local (Qwen2.5-Instruct), plantilla de chat, generate()
+torch>=2.2
+huggingface-hub>=1.0     # descarga de modelos a .modelos/ (python -m rag.modelos)
+tqdm>=4.66               # barras de avance en la terminal
+
+# --- Interfaz web ---
+gradio>=6.0              # python -m rag.interfaz

@@ -1,0 +1,13 @@
+# Entorno virtual de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Índice generado por `python -m rag.indexar` (se reconstruye en cualquier momento)
+indice/
+
+# Modelos descargados de Hugging Face (ver HF_HOME en rag/config.py)
+.modelos/
+
+# Paquete para subir a Google Colab (se genera; ver Colab_RAG.ipynb)
+Proyecto_ALN_colab.zip

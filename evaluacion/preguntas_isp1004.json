@@ -1,0 +1,28 @@
+{
+  "manual": "ISP-1004-Textile-Printing.pdf",
+  "formato": "paginas: páginas del PDF donde está la respuesta ([] = el manual no lo responde). clave: datos que la respuesta debería mencionar; cada grupo es una lista de alternativas (basta una). Se comparan sin mayúsculas ni acentos.",
+  "preguntas": [
+    {"pregunta": "¿Quién inventó la impresión con rodillos grabados y en qué año?", "paginas": [2], "clave": [["1783"], ["Bell"]]},
+    {"pregunta": "¿En qué país comenzó el desarrollo de la serigrafía?", "paginas": [2], "clave": [["Japón", "Japan"]]},
+    {"pregunta": "¿Qué es el batik?", "paginas": [2], "clave": [["cera", "wax"]]},
+    {"pregunta": "¿Qué tintes se pueden usar para imprimir una tela 100% algodón?", "paginas": [2], "clave": [["reactiv"], ["tina", "vat"]]},
+    {"pregunta": "¿Qué significa PFP?", "paginas": [3], "clave": [["prepare for printing", "preparad"]]},
+    {"pregunta": "¿Cuántas pasadas de squeegee pueden necesitar las toallas de baño?", "paginas": [3], "clave": [["cuatro", "4", "four"]]},
+    {"pregunta": "¿Cuáles son los pasos del proceso de impresión textil?", "paginas": [4], "clave": [["pasta", "paste"], ["secado", "dry"], ["fijación", "fixation"], ["lavado", "afterwash"]]},
+    {"pregunta": "¿Para qué sirve el espesante en la pasta de impresión?", "paginas": [5], "clave": null},
+    {"pregunta": "¿Qué es un aglutinante (binder) y por qué lo necesitan los pigmentos?", "paginas": [3, 5], "clave": null},
+    {"pregunta": "¿Qué son los agentes secuestrantes?", "paginas": [6], "clave": [["metal"]]},
+    {"pregunta": "¿Qué porcentaje de la producción mundial de telas estampadas se hace en máquinas de pantalla plana?", "paginas": [7], "clave": [["15"], ["18"]]},
+    {"pregunta": "¿Qué desventajas tiene la impresión con pantalla plana (flat-bed screen printing)?", "paginas": [7, 8], "clave": null},
+    {"pregunta": "¿Cómo llega la pasta de impresión al interior de las pantallas rotativas?", "paginas": [8], "clave": null},
+    {"pregunta": "¿En qué consiste el método de laca para grabar las pantallas?", "paginas": [9], "clave": null},
+    {"pregunta": "¿Qué defectos de impresión pueden aparecer?", "paginas": [10], "clave": null},
+    {"pregunta": "¿A qué temperatura se libera el colorante del papel en la impresión por transferencia de calor?", "paginas": [11], "clave": [["400", "205"]]},
+    {"pregunta": "¿Qué velocidad alcanza la impresión digital ink-jet comparada con las pantallas rotativas?", "paginas": [12], "clave": [["30"], ["70"], ["120"]]},
+    {"pregunta": "¿Para qué tipo de producción es viable la impresión digital ink-jet?", "paginas": [12], "clave": [["50"], ["corbata", "bufanda", "pañuelo", "ties", "scarves"]]},
+    {"pregunta": "¿Qué es la impresión por reserva (resist printing)?", "paginas": [13], "clave": null},
+    {"pregunta": "¿Qué es el flocado?", "paginas": [13], "clave": null},
+    {"pregunta": "¿Cuál es la capacidad de carga máxima del montacargas?", "paginas": [], "clave": [["No encontré"]]},
+    {"pregunta": "¿Cada cuánto se cambia el aceite del motor?", "paginas": [], "clave": [["No encontré"]]}
+  ]
+}
